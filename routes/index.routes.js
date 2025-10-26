@@ -1,7 +1,7 @@
 import ejemplo from './ejemplo.routes.js';
 import { Router } from 'express';
-const routesIndx = Router();
+const indexRoutes = Router();
 
-routesIndx.use('/ejemplo', ejemplo);
+indexRoutes.use('/ejemplo', ejemplo);
 
-export default routesIndx;
+export default indexRoutes;
